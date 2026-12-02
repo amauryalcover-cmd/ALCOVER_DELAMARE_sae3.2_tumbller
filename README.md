@@ -14,7 +14,7 @@ Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectif
 | [code_origine](code_origine) | Code d'origine ELEGOO V1.1 |
 | [compte_rendu_seance](compte_rendu_seance) | Document d'état d'avancement de chaque séance |
 | [Schema](Schema) | schéma structurel et fonctionnel |
-| [Tumbller_epure1](Tumbller_epure1) | Version1 du code épuré(modifications à venir) |
+| [Tumbller](Tumbller) | Version1 du code épuré(modifications à venir) |
 
 
 ## Documents
