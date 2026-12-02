@@ -4,16 +4,17 @@ SAé3.2 / Robot Auto balancé
 
 Projet de SAÉ 3.2 du BUT GEII (IUT de Rouen), groupe A : Amaury ALCOVER et Mathieu DELAMARE.
 
-Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectifs sont de remettre le robot en service en documentant les vérifications et en épurant son code, puis de lui ajouter une fonction de redressement autonome.
+Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectifs sont de garder le robot en service en documentant les vérifications et en épurant son code d'origine.
 
 ## Contenu du dépôt
 
 | Dossier | Contenu |
 |---|---|
-| [documents](documents) | Cahier des charges, manuel ELEGOO, audit du firmware et états d'avancement |
-| [code_origine](code_origine) | Code d'origine ELEGOO V1.1, gardé tel quel comme référence |
-| [seance4_epuration](seance4_epuration) | Code commenté, code épuré et tests de non-régression (jalon 1) |
-| [seance5_redressement](seance5_redressement) | Code avec le redressement autonome (jalon 2) |
+| [Documents projet]| Cahier des charges, manuel ELEGOO, audit du firmware |
+| [code_origine](code_origine) | Code d'origine ELEGOO V1.1 |
+| [compte_rendu_seance] | Document d'état d'avancement de chaque séance |
+| [Schema] | schéma structurel et fonctionnel |
+| [Tumbller_epure1] | Version1 du code épuré(modifications à venir) |
 
 Chaque dossier de séance a son propre README, qui explique comment le code fonctionne.
 
@@ -27,7 +28,7 @@ Chaque dossier de séance a son propre README, qui explique comment le code fonc
 
 Pour télécharger un fichier, cliquez dessus puis sur le bouton de téléchargement. Pour récupérer tout le dépôt, utilisez Code > Download ZIP.
 
-Le schéma fonctionnel, le schéma structurel et le procès-verbal de réception sont en cours de rédaction.
+Le schéma fonctionnel, le schéma structurel et le procès-verbal de réception sont en cours d'actualisation.
 
 ## Code officiel
 
