@@ -1,0 +1,70 @@
+/*
+ * config.h : toutes les constantes reglables du programme, avec leur unite.
+ * Valeurs identiques au firmware d'origine ELEGOO (20191012).
+ * Ne modifier une valeur qu'avec un essai d'equilibre derriere (tests T1 et T2).
+ */
+#ifndef config_h
+#define config_h
+
+// ---- Cadence de l'asservissement ----
+const int   PERIODE_ISR_MS = 5;          // periode de l'interruption balanceCar() (Timer2)
+const float DT_S = 0.005;                // pas du filtre de Kalman, en s : doit valoir PERIODE_ISR_MS / 1000
+const int   NB_PERIODES_VITESSE = 8;     // boucles vitesse et rotation executees 1 fois sur 8 (40 ms)
+
+// ---- Regulateur d'angle (PD) ----
+const float KP_EQUILIBRE = 55;           // gain proportionnel, en pas de PWM par degre
+const float KD_EQUILIBRE = 0.75;         // gain derive, en pas de PWM par deg/s
+
+// ---- Regulateur de vitesse (PI, entree = impulsions codeurs) ----
+const float KP_VITESSE = 10;
+const float KI_VITESSE = 0.26;
+const float COEF_FILTRE_VITESSE = 0.7;   // filtre passe-bas : nouvelle = 0,7 x ancienne + 0,3 x mesure
+const int   LIMITE_INTEGRALE_VITESSE = 3000;
+
+// ---- Regulateur de rotation (gyroscope axe Z) ----
+const float KD_ROTATION = 0.5;           // gain sur la vitesse de rotation
+
+// ---- Calibration de la centrale inertielle ----
+const float ANGLE_ZERO = 0;              // decalage d'angle, en degres
+const float VITESSE_ANGULAIRE_ZERO = 0;  // decalage du gyroscope X, en deg/s
+
+// ---- Parametres du filtre de Kalman ----
+const float Q_ANGLE = 0.001;
+const float Q_GYRO = 0.005;
+const float R_ANGLE = 0.5;
+const float C_0 = 1;
+const float K1 = 0.05;                   // parametre transmis a Angle(), non utilise par le filtre
+
+// ---- Securites ----
+const float ANGLE_LIMITE_DEG = 22;       // au-dela de +/- 22 degres, le robot est considere tombe : moteurs coupes
+const int   PWM_MAX = 255;               // limite de la commande moteur (analogWrite 8 bits)
+
+// ---- Surveillance de la batterie ----
+const float TENSION_PLEINE_V = 7.8;      // au-dessus : batterie correcte
+const float TENSION_COUPURE_V = 7.0;     // en dessous : moteurs coupes
+const float VREF_ADC_V = 1.1;            // reference interne du convertisseur (analogReference(INTERNAL))
+const float R_HAUT_KOHM = 10;            // pont diviseur de mesure (R7)
+const float R_BAS_KOHM = 1.5;            // pont diviseur de mesure (R8)
+const unsigned long PERIODE_MESURE_TENSION_MS = 1000;
+
+// ---- Consignes de deplacement (utilisees au jalon 3) ----
+const int VITESSE_AVANCE = 40;           // consigne de vitesse, en impulsions codeurs par periode de 40 ms
+const int VITESSE_ROTATION = 50;         // consigne de rotation
+
+// ---- Sequence de demarrage ----
+const unsigned long DELAI_STOP_VERS_EQUILIBRE_MS = 1000;  // en STOP : reprise de l'equilibre si le robot est droit depuis 1 s
+const unsigned long DELAI_START_MS = 2000;                 // en START : verification de l'angle apres 2 s
+const unsigned long INSTANT_DEMARRAGE_MS = 2000;           // passage automatique en START 2 s apres la mise sous tension
+
+// ---- Affichage de l'angle sur le port serie (moniteur serie, 9600 bauds) ----
+// 1 = l'angle est envoye toutes les 100 ms (utile pour les tests au PC)
+// 0 = rien n'est envoye : a mettre au jalon 3, le port serie servira a l'ESP32
+#define AFFICHAGE_ANGLE_SERIE 1
+
+// ---- Divers ----
+const unsigned long PERIODE_CLIGNOTEMENT_MS = 100;
+const unsigned long PERIODE_ULTRASONS_MS = 50;
+const float CM_PAR_US_ALLER_RETOUR = 0.017;  // 340 m/s / 2 = 0,017 cm/us
+const unsigned long PERIODE_AFFICHAGE_MS = 100;
+
+#endif
