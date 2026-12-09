@@ -6,7 +6,7 @@ Projet de SAÉ 3.2 du BUT GEII (IUT de Rouen), groupe A : Amaury ALCOVER et Math
 
 Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectifs sont de garder le robot en service en documentant les vérifications et en épurant son code d'origine.
 
-## Contenu du dépôt
+## Contenu du dépôt 1.1
 
 | Dossier | Contenu |
 |---|---|
@@ -16,6 +16,15 @@ Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectif
 | [Schema](Schema) | schéma structurel et fonctionnel |
 | [Tumbller](Tumbller) | Version1 du code épuré(modifications à venir) |
 
+Contenu du dépôt 1.1
+
+| Dossier | Contenu |
+|---|---|
+| [Documents projet](Document_projet)| Cahier des charges, manuel ELEGOO, audit du firmware |
+| [code_origine](code_origine) | Code d'origine ELEGOO V1.1 |
+| [compte_rendu_seance](compte_rendu_seance) | Document d'état d'avancement de chaque séance |
+| [Schema1.2](Schema1.2) | schéma structurel et fonctionnel actualisé|
+| [Tumbller](Tumbller) | Version2 du code épuré |
 
 ## Documents
 
