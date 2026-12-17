@@ -5,8 +5,8 @@ SAé3.2 / Robot Auto balancé
 Projet de SAÉ 3.2 du BUT GEII (IUT de Rouen), groupe A : Amaury ALCOVER et Mathieu DELAMARE.
 
 Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectifs sont de garder le robot en service en documentant les vérifications et en épurant son code d'origine.
-### Jalon 1
-## Contenu du dépôt jalon1.1
+## Jalon 1
+### Contenu du dépôt jalon1.1
 
 | Dossier | Contenu |
 |---|---|
@@ -16,7 +16,7 @@ Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectif
 | [Schema](Schema) | schéma structurel et fonctionnel |
 | [Tumbller](Tumbller) | Version1 du code épuré(modifications à venir) |
 
-## Contenu du dépôt jalon1.2
+### Contenu du dépôt jalon1.2
 
 | Dossier | Contenu |
 |---|---|
@@ -27,7 +27,7 @@ Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectif
 | [Tumbller_1.2](Tumbller_1.2) | Version2 du code épuré |
 | [Tumbller_1.2filtre](Tumbller_1.2filtre) | code épuré avec filtre de Kalman remplacé|
 
-### Jalon 2
+## Jalon 2
 | Dossier | Contenu |
 |---|---|
 | [Documents projet](Document_projet)| Cahier des charges, manuel ELEGOO, audit du firmware, Procès-verbal |
@@ -37,7 +37,7 @@ Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectif
 | [Tumbller_jalon2](Tumbller_jalon2) | code épuré jalon 2|
 | [Tumbller_jalon2filtre](Tumbller_jalon2filtre) | code épuré jalon2 avec filtre de Kalman remplacé|
 
-### Documents
+## Documents
 
 - [Cahier des charges SAÉ 3.2](documents/Cahier_des_charges_SAE3.2.pdf)
 - [Manuel utilisateur Tumbller (ELEGOO, FR)](documents/Manuel_utilisateur_Tumbller_ELEGOO_FR.pdf)
